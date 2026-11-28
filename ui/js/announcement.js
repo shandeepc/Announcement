@@ -1,6 +1,6 @@
 /*
 Project - Announcement
-Version - 3.1
+Version - 3.2
 Author - Shandeep - https://www.linkedin.com/in/shandeepsrinivas/
 */
 
@@ -27,7 +27,7 @@ function announcementObserverForMutation(selector) {
 function announcementDisplay(toAnnounce) {
 	if (toAnnounce) {
 		announcementObserverForMutation('.padder-v').then((elm) => {
-			jQuery('.padder-v').before(toAnnounce);
+			jQuery('.padder-v').first().before(toAnnounce);
 		});
 	}
 }

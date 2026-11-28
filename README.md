@@ -3,10 +3,14 @@
 # Announcement
 
 ### Plugin Name: - Announcement
-### Plugin Version: - 3.1
-### Supported version: - Identity IQ 8.0 or above 
-### Supported version: - Any Chromium or Firefox browser (Internet Explorer not supported)
+### Plugin Version: - 3.2
+### Supported version: - Identity IQ 9.0 or above (Apache Tomcat 10 & 11)
+### Supported browser: - Any Chromium or Firefox browser (Internet Explorer not supported)
 ### Primary function: - This plugin can be used to display Scrolling Text on top of the Home Page.
+
+## New In Version 3.2
+1. Upgraded for SailPoint IdentityIQ 9.0 running on Apache Tomcat 10 and 11.
+2. Migrated JAX-RS REST annotations from `javax.ws.rs` to Jakarta EE `jakarta.ws.rs`.
 
 ## New In Version 3.0
 1. Added 'Animation' - 6 different animations to choose from also 'No Animation' makes the announcement a static text.
