@@ -5,15 +5,18 @@ This plugin enables administrators to display  announcement messages at the top 
 ___
 ### Versions
 
-Version 3.2
-: **Supported Identity IQ version** -  9.0 or above (Apache Tomcat 10 & 11)
-: **Supported Java Version** - JDK 17 or above
-: **Supported browser** - Any Chromium or Firefox browser
+**Version 3.2**
 
-Version 3.1
-: **Supported Identity IQ version** -  8.0 to 8.5 (Apache Tomcat 9)
-: **Supported Java Version** - JDK 11 or above
-: **Supported browser** - Any Chromium or Firefox browser
+> **Supported Identity IQ version** -  9.0 or above (Apache Tomcat 10 & 11)\
+> **Supported Java Version** - JDK 17 or above\
+> **Supported browser** - Any Chromium or Firefox browser
+
+**Version 3.1**
+
+> **Supported Identity IQ version** -  8.0 to 8.5 (Apache Tomcat 9)\
+> **Supported Java Version** - JDK 11 or above\
+> **Supported browser** - Any Chromium or Firefox browser
+
 ___
 ## New In Version 3.2
 1. Upgraded for SailPoint IdentityIQ 9.0 running on Apache Tomcat 10 and 11.
